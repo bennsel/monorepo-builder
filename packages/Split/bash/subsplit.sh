@@ -110,6 +110,7 @@ function publish()
 
     split_branch
     split_tag
+    rm -rf ${PWD}
 }
 
 function split_branch()
